@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riff Wreckers: como instalar</title>
+<meta name="description" content="Corrida com combate e rock. Baixe para Windows, Mac ou Linux.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<nav><a href="index.html">Página inicial</a><a href="imagens.html">Imagens</a><a href="instalar.html" aria-current="page">Instalação</a></nav>
+<main>
+<h1>Como instalar</h1>
+<p><a href="index.html">Baixar o jogo</a></p>
+<details id="Windows"><summary>Windows</summary><ol>
+<li>Clique com o botão direito no .zip e escolha <b>Extrair tudo</b>. Não abra o jogo de dentro do .zip.</li>
+<li>Na pasta extraída, abra <code>RiffWreckers.exe</code>.</li>
+<li>Se aparecer “O Windows protegeu o computador”, clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>. O aviso aparece porque o jogo não tem assinatura paga.</li>
+</ol></details>
+<details id="Mac"><summary>Mac (chip da Apple ou Intel)</summary><ol>
+<li>Abra o .zip e arraste o <b>RiffWreckers</b> para a pasta Aplicativos.</li>
+<li>Abra o jogo. O Mac bloqueia na primeira vez.</li>
+<li>Vá em <b>Ajustes do Sistema &gt; Privacidade e Segurança</b>, desça até o aviso sobre o RiffWreckers e clique em <b>Abrir Mesmo Assim</b>.</li>
+<li>Se disser que o aplicativo “está danificado”, abra o Terminal, cole as duas linhas e abra o jogo de novo:
+<pre>xattr -cr /Applications/RiffWreckers.app
+codesign --force --deep --sign - /Applications/RiffWreckers.app</pre></li>
+</ol></details>
+<details id="Linux"><summary>Linux (64 bits)</summary><ol>
+<li>Extraia a pasta inteira do .zip.</li>
+<li>Abra o arquivo <code>RiffWreckers.x86_64</code>.</li>
+<li>Se não abrir, entre na pasta pelo terminal e rode:
+<pre>chmod +x RiffWreckers.x86_64
+./RiffWreckers.x86_64</pre></li>
+</ol></details>
+<p class="nota">Para jogar online, todos precisam da mesma versão. <a href="CREDITOS.txt">Créditos e licenças</a></p>
+</main>
+<script>
+const ua = navigator.userAgent;
+const so = location.hash.slice(1) || (/Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac" : /Linux|X11/.test(ua) && !/Android|CrOS/.test(ua) ? "Linux" : "");
+const d = so && document.getElementById(so);
+if (d) d.open = true;
+</script>
+</body>
+</html>
