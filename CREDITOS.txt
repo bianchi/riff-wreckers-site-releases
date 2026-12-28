@@ -1,0 +1,55 @@
+- Musicas/ (menos Car Car): "FREE Energy Hard Rock Music Pack", Andrew Sitkov Music, Unity Asset Store (licença padrão EULA). Convertidas para OGG e niveladas em -14 LUFS.
+- Musicas/Welcome To The Show.ogg: "Welcome to the Show", Kevin MacLeod (incompetech.com), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Volume igualado. O crédito é obrigatório em toda versão distribuída.
+- Musicas/Eyesplit.ogg: "Eyesplit", © 2016 Shane Ivers (https://www.silvermansound.com/free-music/eyesplit), CC BY 4.0. Volume igualado. O crédito é obrigatório em toda versão distribuída.
+- Carro/Re.wav: "Car in reverse #2", BigSoundBank (https://bigsoundbank.com/car-in-reverse-2-s0848.html), CC0, escolhida pelo dono. Do engate ao auge, mais um laço com o tom nivelado, por `ferramentas-motor.py`.
+- Carro/Pneus.wav: "Car tire squeal skid loop", Tom Haigh (audible-edge), enviado por qubodup, OpenGameArt (https://opengameart.org/content/car-tire-squeal-skid-loop), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Convertido para mono e volume ajustado por `ferramentas-motor.py`. O crédito é obrigatório em toda versão distribuída.
+- Carro/Motor.wav: "Car engine loop 96kHz, 4s", qubodup, OpenGameArt (https://opengameart.org/content/car-engine-loop-96khz-4s), CC BY 3.0. Convertido para mono e volume ajustado por `ferramentas-motor.py`. O crédito é obrigatório em toda versão distribuída.
+- Efeitos/: Tiro, Explosao, Granada, Batida, Acerto e GolpeNoEscudo montados com gravações CC0 do OpenGameArt (sons-gravados/opengameart): 25 CC0 bang, 100 CC0 metal and wood e 75 CC0 breaking (rubberduck), Mechanical Explosion, Chunky Explosion, Battle at sea, 27 Metal Audio Samples, The Free Firearm Sound Library. Laser: "Theremin Laser SFX" (Long/Space 4), Zane Little Music, CC0, https://opengameart.org/content/theremin-laser-sfx, escolhido pelo dono. Os outros são sintetizados por `ferramentas-sons.py`.
+
+- Falas/ listadas em GRAVADAS, de `ferramentas-voz.py`: voz "Eliel", gerada pelo dono na ElevenLabs e tratada por `ferramentas-voz.py`. Conferir se o plano usado permite uso comercial.
+- Efeitos/Motores.wav: dois sons gerados pelo dono na ElevenLabs (sons-gravados/), cortados por `ferramentas-sons.py`. Mesma ressalva.
+- Musicas/Car Car.ogg: "Car - Car Music", alex-morgan, Pixabay (https://pixabay.com/sound-effects/musical-car-car-music-545487/), esticada por `ferramentas-musica.py`. Licença de conteúdo do Pixabay, lida em 26/12/2026: pode usar e adaptar de graça, sem crédito obrigatório; não pode vender nem distribuir a faixa solta. A página marca a faixa como gerada por IA e registrada no Content ID: vídeos do jogo podem receber reivindicação automática no YouTube.
+- Carro/Mira1 a Mira3.wav: "Missile Lock Warning", Chisper, Pixabay (https://pixabay.com/sound-effects/film-special-effects-missile-lock-warning-652800/), escolhida pelo dono e cortada por `ferramentas-alerta.py`. Mesma licença do Pixabay; marcada como gerada por IA.
+- Efeitos/Missil.wav: "Rocket Launcher", 49053354, Pixabay (https://pixabay.com/sound-effects/film-special-effects-rocket-launcher-307512/), escolhido pelo dono, montado por `ferramentas-sons.py`. Mesma licença do Pixabay.
+- Narrador/: "Announcer kill sounds", gravado por Antti Saari e editado por TripleSnail, OpenGameArt (https://opengameart.org/content/announcer-kill-sounds), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Volume igualado. O crédito é obrigatório em toda versão distribuída.
+
+- Asfalto, Areia e Rocha partem de fotos do Poly Haven (CC0, uso livre): asphalt_02, gravelly_sand e rock_face_03, em https://polyhaven.com. Originais em cenario-fotos/; tratamento em ferramentas-cenario.py.
+- Todo o resto desta pasta é próprio, desenhado por ferramentas-cenario.py.
+
+- Falcon/: "Ford Falcon XB GT Interceptor", de sarayel, Sketchfab, CC BY-SA 4.0 (crédito obrigatório; o modelo adaptado continua sob a mesma licença)
+  https://sketchfab.com/3d-models/ford-falcon-xb-gt-interceptor-bdb8783310e34bf896cf0cde08bac168
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Alterações: texturas reunidas numa folha, lataria com a cor do jogador, vidros escurecidos, marca do pneu apagada, rodas separadas, menos triângulos. Não há logotipo da Ford no modelo.
+- Ravager/ (transport-5094) e Bonecrusher/ (armored-truck-5095): PixelLabs, Pixabay (Pixabay Content License: uso livre no jogo, não repassar o modelo solto).
+  Alterações: rodas separadas e completadas, lataria com a cor do jogador, menos triângulos.
+  Os três passam por `ferramentas-carros.py` e `ImportarCarros.ConverterGlb`.
+- Karadag/: "Mad Max Cars Chv", de MertKaradag, Sketchfab, CC BY 4.0 (crédito obrigatório; o carro leva o nome do autor). Convertido pelo mesmo caminho.
+  https://sketchfab.com/3d-models/mad-max-cars-chv-b28debb6af9f4ecaa2f7b18fa75c383f
+  Alterações: texturas reunidas numa folha, lataria com a cor do jogador, vidros e lentes refeitos, menos triângulos.
+- Obstaculos/Cranio0 a 4.obj: "Lowpoly Animal Skulls - 1", de Loïc Norgeot, Sketchfab, CC BY 4.0 (crédito obrigatório). Alterações: tamanho, cores reunidas numa folha, menos triângulos (`ferramentas-cranios.py`).
+  https://sketchfab.com/3d-models/lowpoly-animal-skulls-1-2938b8237531482d9750ce2717fbe099
+- Obstaculos/Tanque.obj: "old oil tank", de Kwon_Hyuk, Sketchfab, CC BY 4.0 (crédito obrigatório). Alterações: tamanho e textura reunida na folha.
+  https://sketchfab.com/3d-models/old-oil-tank-374a3d2f72364ad9bdaf29197ca2f843
+- Obstaculos/: "Post-Apocalyptic Barrels" e "Concrete Barriers Pack", Sector Warzone, Unity Asset Store (gratuitos, licença padrão EULA). Cores em `Cenario/Obstaculos.png`, por `ferramentas-obstaculos.py`.
+- Celestia/: "Hypercar Celestia", Paddy Productions, Unity Asset Store (gratuito, licença padrão EULA). Sem logotipos; materiais trocados.
+- MonsterTruck/: "Free RC Monster Truck", RetroStyle Games, Unity Asset Store (gratuito, licença padrão EULA). Remodelado em `Assets/Editor/ModelosBaixados.cs` e `CarShapes.cs`.
+- Doomsday/: "Doomsday Pickup Truck", RetroStyle Games, Unity Asset Store (gratuito, licença padrão EULA). Texturas reunidas por `ferramentas-atlas.py`; malha convertida por `Assets/Editor/ImportarCarros.cs`.
+- Policia/: "Heavy Police Car", 3DRedBox, Unity Asset Store (gratuito, licença padrão EULA). Mesma conversão.
+
+## Personagens e banda (abertura, capa e tela de escolha)
+
+Entram no jogo só como imagens renderizadas (`Interface/Abertura.png` e `Interface/Pilotos/`). CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (crédito obrigatório).
+Alterações: poses novas, tatuagens, cabelo, roupas, sujeira e desgaste, cores, partes trocadas entre modelos.
+
+- "Viking berserker - Game Ready (Rigged)", Blue Spirit: https://sketchfab.com/3d-models/viking-berserker-game-ready-rigged-43b83664595a49ccbbf2b3f9cd1d7f84
+- "Punk Ink Girl", EXOTIKA: https://sketchfab.com/3d-models/punk-ink-girl-def48112c5a441339bfdf95c88114ecc
+- "Sexy Gangsta Girl 3", EXOTIKA: https://sketchfab.com/3d-models/sexy-gangsta-girl-3-aa1897f7fa684e83ae4e06c02f9dfea1
+- "RUSTHOWL // The Bonebound Renegade", Atahan3D: https://sketchfab.com/3d-models/rusthowl-the-bonebound-renegade-933907e14aae417bab6a01ae3e14d54f
+- "BLACKSMITH", Vaibhav Nigam: https://sketchfab.com/3d-models/blacksmith-312d59262c3b4477abf4ef046f7b5706
+- "Some Gas Mask pls", csheffield: https://sketchfab.com/3d-models/some-gas-mask-pls-75bb650c38ac445ebbbe8601aec2ce03
+- "Worn Vagabond women Leather Boot", Lassi Kaukonen, e "Steel Cap Boot", Adel Belloulhi (Sketchfab)
+- "Post Apocalyptic Telecaster - Final GAP", Lars Maes: https://sketchfab.com/3d-models/post-apocalyptic-telecaster-final-gap-cd01cec9b03d42eaa17c5ea3972809b7
+- "Cliff Burton's bass has seen some better days", Lennon Mazet: https://sketchfab.com/3d-models/cliff-burtons-bass-has-seen-some-better-days-9aeb21f6905641849ea2a6d8d645e33e
+- "Drum Kit", Serg.Morgun: https://sketchfab.com/3d-models/drum-kit-99218427e7a2424ea8afc9b8c668a5c7
+- "Baseball bat", Markitolog: https://sketchfab.com/3d-models/baseball-bat-9ad6b2b97b594222a803586b7d769a3c
+- "Woman Base Character", grab3d, CC0 (feito com IA; declarar na Steam): https://grab3d.com/models/characters/woman-base-character/

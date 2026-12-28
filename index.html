@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riff Wreckers: baixar o jogo</title>
+<meta name="description" content="Corrida com combate e rock. Baixe para Windows, Mac ou Linux.">
+<style>
+body{margin:0;background:#0e0908;color:#ebdfc4;font:17px/1.5 Lato,system-ui,sans-serif;text-align:center}
+img{display:block;width:100%;max-width:1200px;height:auto;margin:0 auto}
+main{max-width:720px;margin:0 auto;padding:8px 20px 48px}
+h1{margin:8px 0 4px;font-size:30px;color:#e0592f}
+.botao{display:inline-block;margin:18px 0 6px;padding:16px 40px;background:#d24716;color:#fff;font-weight:700;font-size:22px;text-decoration:none;border-radius:4px}
+.botao:hover,.botao:focus-visible{background:#f0601f}
+a{color:#f08a5a}
+.nota{color:#a2947e;font-size:14px}
+section{margin-top:28px;text-align:left;background:#1b1311;border:1px solid #4a3329;border-radius:4px;padding:4px 20px}
+code{background:#000;padding:2px 5px;border-radius:3px;font-size:14px;word-break:break-all}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<img src="capa.jpg" alt="A banda do Riff Wreckers com os carros de combate ao fundo">
+<main>
+<h1>Corrida, combate e rock pesado</h1>
+<p>Até 8 carros, armas, campeonato e partidas online com os amigos.</p>
+<p id="celular" hidden><strong>O jogo é só para computador.</strong> Abra esta página no PC para baixar.</p>
+<a id="principal" class="botao" href="#" hidden></a>
+<div id="tamanho" class="nota"></div>
+<p id="outros"></p>
+<p id="versao" class="nota"></p>
+<section id="como" hidden></section>
+<p class="nota"><a href="CREDITOS.txt">Créditos e licenças</a></p>
+</main>
+<script>
+const REPO = "bianchi/riff-wreckers-site-releases";
+const SO = {
+  Windows: "Extraia a pasta inteira do .zip e abra <code>RiffWreckers.exe</code>. Se aparecer “O Windows protegeu o computador”, clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.",
+  Mac: "Arraste o RiffWreckers para Aplicativos. Na primeira vez o Mac bloqueia: em <b>Ajustes do Sistema &gt; Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.",
+  Linux: "Extraia a pasta inteira do .zip e abra <code>RiffWreckers.x86_64</code>."
+};
+const link = so => `https://github.com/${REPO}/releases/latest/download/RiffWreckers-${so}.zip`;
+const ua = navigator.userAgent;
+const celular = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+const meu = celular ? null : /Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac" : /Linux|X11/.test(ua) && !/CrOS/.test(ua) ? "Linux" : null;
+const $ = id => document.getElementById(id);
+$("celular").hidden = !celular;
+if (meu) {
+  $("principal").hidden = $("como").hidden = false;
+  $("principal").href = link(meu);
+  $("principal").textContent = "Baixar para " + meu;
+  $("como").innerHTML = `<p><b>Como abrir no ${meu}:</b> ${SO[meu]}</p>`;
+}
+$("outros").innerHTML = (meu ? "Não é o seu sistema? Baixe para " : "Baixar para ") +
+  Object.keys(SO).filter(s => s !== meu).map(s => `<a href="${link(s)}">${s}</a>`).join(" ou ");
+// Número da versão e tamanho; sem resposta do GitHub, os botões continuam funcionando.
+fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r => r.ok ? r.json() : null).then(r => {
+  if (!r) return;
+  $("versao").textContent = `Versão ${r.tag_name}, de ${new Date(r.published_at).toLocaleDateString("pt-BR")}`;
+  const a = meu && r.assets.find(a => a.name === `RiffWreckers-${meu}.zip`);
+  if (a) $("tamanho").textContent = Math.round(a.size / 1e6) + " MB";
+}).catch(() => {});
+</script>
+</body>
+</html>
