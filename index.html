@@ -56,7 +56,7 @@ $("outros").innerHTML = (meu ? "Não é o seu sistema? Baixe para " : "Baixar pa
 // Número da versão e tamanho; sem resposta do GitHub, os botões continuam funcionando.
 fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r => r.ok ? r.json() : null).then(r => {
   if (!r) return;
-  $("versao").textContent = `Versão ${r.tag_name}, de ${new Date(r.published_at).toLocaleDateString("pt-BR")}`;
+  $("versao").textContent = `Versão ${r.tag_name.replace(/^v/, "")}, de ${new Date(r.published_at).toLocaleDateString("pt-BR")}`;
   const a = meu && r.assets.find(a => a.name === `RiffWreckers-${meu}.zip`);
   if (a) $("tamanho").textContent = Math.round(a.size / 1e6) + " MB";
 }).catch(() => {});
