@@ -26,33 +26,25 @@
 <p id="legenda"></p>
 <div class="controles">
 <button id="antes" aria-label="Imagem anterior">‹</button>
-<button id="tocar"></button>
 <button id="depois" aria-label="Próxima imagem">›</button>
 <button id="fechar" aria-label="Fechar">✕</button>
 </div>
 </dialog>
 <script>
 const fotos = [...document.querySelectorAll(".fotos a")], $ = id => document.getElementById(id), show = $("show");
-let atual = 0, relogio = null, toqueX = null;
+let atual = 0, toqueX = null;
 function mostrar(i) {
   atual = (i + fotos.length) % fotos.length;
   $("grande").src = fotos[atual].href;
   $("grande").alt = fotos[atual].querySelector("img").alt;
   $("legenda").textContent = `${$("grande").alt} (${atual + 1} de ${fotos.length})`;
 }
-function passar(ligado) {
-  clearInterval(relogio);
-  relogio = ligado ? setInterval(() => mostrar(atual + 1), 4000) : null;
-  $("tocar").textContent = ligado ? "❚❚ Pausar" : "▶ Passar sozinho";
-}
-const ir = passo => { passar(false); mostrar(atual + passo); };
-fotos.forEach((a, i) => a.onclick = e => { e.preventDefault(); mostrar(i); show.showModal(); passar(true); });
+const ir = passo => mostrar(atual + passo);
+fotos.forEach((a, i) => a.onclick = e => { e.preventDefault(); mostrar(i); show.showModal(); });
 $("antes").onclick = () => ir(-1);
 $("depois").onclick = () => ir(1);
 $("grande").onclick = () => ir(1);
-$("tocar").onclick = () => passar(!relogio);
 $("fechar").onclick = () => show.close();
-show.onclose = () => passar(false);
 show.onkeydown = e => { if (e.key === "ArrowLeft") ir(-1); if (e.key === "ArrowRight") ir(1); };
 show.ontouchstart = e => toqueX = e.touches[0].clientX;
 show.ontouchend = e => { const d = e.changedTouches[0].clientX - toqueX; if (Math.abs(d) > 50) ir(d < 0 ? 1 : -1); };
