@@ -14,8 +14,14 @@ h1{margin:8px 0 4px;font-size:30px;color:#e0592f}
 .botao:hover,.botao:focus-visible{background:#f0601f}
 a{color:#f08a5a}
 .nota{color:#a2947e;font-size:14px}
-section{margin-top:28px;text-align:left;background:#1b1311;border:1px solid #4a3329;border-radius:4px;padding:4px 20px}
 code{background:#000;padding:2px 5px;border-radius:3px;font-size:14px;word-break:break-all}
+h2{font-size:21px;color:#e0592f;margin:40px 0 12px}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;max-width:1040px;margin:0 auto;padding:0 16px}
+figure{margin:0}figure img{border:1px solid #4a3329;border-radius:4px}figcaption{color:#a2947e;font-size:14px;margin-top:4px}
+details{text-align:left;background:#1b1311;border:1px solid #4a3329;border-radius:4px;padding:0 20px;margin-bottom:10px}
+summary{cursor:pointer;padding:14px 0;font-weight:700}
+pre{background:#000;padding:12px;border-radius:4px;overflow-x:auto;font-size:14px}
+li{margin-bottom:6px}
 [hidden]{display:none}
 </style>
 </head>
@@ -29,16 +35,43 @@ code{background:#000;padding:2px 5px;border-radius:3px;font-size:14px;word-break
 <div id="tamanho" class="nota"></div>
 <p id="outros"></p>
 <p id="versao" class="nota"></p>
-<section id="como" hidden></section>
-<p class="nota"><a href="CREDITOS.txt">Créditos e licenças</a></p>
+</main>
+<h2>Imagens do jogo</h2>
+<div class="fotos">
+<figure><a href="combate.jpg"><img src="combate.jpg" alt="Corrida com 8 carros e armas" loading="lazy" width="1280" height="720"></a><figcaption>Corrida com 8 carros e armas</figcaption></figure>
+<figure><a href="explosao.jpg"><img src="explosao.jpg" alt="Acerte e exploda os rivais" loading="lazy" width="1280" height="720"></a><figcaption>Acerte e exploda os rivais</figcaption></figure>
+<figure><a href="garagem.jpg"><img src="garagem.jpg" alt="Escolha o piloto, o carro e a cor" loading="lazy" width="1280" height="720"></a><figcaption>Escolha o piloto, o carro e a cor</figcaption></figure>
+<figure><a href="loja.jpg"><img src="loja.jpg" alt="Loja entre as etapas do campeonato" loading="lazy" width="1280" height="720"></a><figcaption>Loja entre as etapas do campeonato</figcaption></figure>
+<figure><a href="tela-dividida.jpg"><img src="tela-dividida.jpg" alt="Até 4 jogadores na mesma tela" loading="lazy" width="1280" height="720"></a><figcaption>Até 4 jogadores na mesma tela</figcaption></figure>
+<figure><a href="podio.jpg"><img src="podio.jpg" alt="Pódio do campeão" loading="lazy" width="1280" height="720"></a><figcaption>Pódio do campeão</figcaption></figure>
+</div>
+<main>
+<h2>Como instalar</h2>
+<details id="Windows"><summary>Windows</summary><ol>
+<li>Clique com o botão direito no .zip e escolha <b>Extrair tudo</b>. Não abra o jogo de dentro do .zip.</li>
+<li>Na pasta extraída, abra <code>RiffWreckers.exe</code>.</li>
+<li>Se aparecer “O Windows protegeu o computador”, clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>. O aviso aparece porque o jogo não tem assinatura paga.</li>
+</ol></details>
+<details id="Mac"><summary>Mac (chip da Apple ou Intel)</summary><ol>
+<li>Abra o .zip e arraste o <b>RiffWreckers</b> para a pasta Aplicativos.</li>
+<li>Abra o jogo. O Mac bloqueia na primeira vez.</li>
+<li>Vá em <b>Ajustes do Sistema &gt; Privacidade e Segurança</b>, desça até o aviso sobre o RiffWreckers e clique em <b>Abrir Mesmo Assim</b>.</li>
+<li>Se disser que o aplicativo “está danificado”, abra o Terminal, cole as duas linhas e abra o jogo de novo:
+<pre>xattr -cr /Applications/RiffWreckers.app
+codesign --force --deep --sign - /Applications/RiffWreckers.app</pre></li>
+</ol></details>
+<details id="Linux"><summary>Linux (64 bits)</summary><ol>
+<li>Extraia a pasta inteira do .zip.</li>
+<li>Abra o arquivo <code>RiffWreckers.x86_64</code>.</li>
+<li>Se não abrir, entre na pasta pelo terminal e rode:
+<pre>chmod +x RiffWreckers.x86_64
+./RiffWreckers.x86_64</pre></li>
+</ol></details>
+<p class="nota">Para jogar online, todos precisam da mesma versão. <a href="CREDITOS.txt">Créditos e licenças</a></p>
 </main>
 <script>
 const REPO = "bianchi/riff-wreckers-site-releases";
-const SO = {
-  Windows: "Extraia a pasta inteira do .zip e abra <code>RiffWreckers.exe</code>. Se aparecer “O Windows protegeu o computador”, clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.",
-  Mac: "Arraste o RiffWreckers para Aplicativos. Na primeira vez o Mac bloqueia: em <b>Ajustes do Sistema &gt; Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.",
-  Linux: "Extraia a pasta inteira do .zip e abra <code>RiffWreckers.x86_64</code>."
-};
+const SO = ["Windows", "Mac", "Linux"];
 const link = so => `https://github.com/${REPO}/releases/latest/download/RiffWreckers-${so}.zip`;
 const ua = navigator.userAgent;
 const celular = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
@@ -46,13 +79,13 @@ const meu = celular ? null : /Windows/.test(ua) ? "Windows" : /Macintosh/.test(u
 const $ = id => document.getElementById(id);
 $("celular").hidden = !celular;
 if (meu) {
-  $("principal").hidden = $("como").hidden = false;
+  $("principal").hidden = false;
   $("principal").href = link(meu);
   $("principal").textContent = "Baixar para " + meu;
-  $("como").innerHTML = `<p><b>Como abrir no ${meu}:</b> ${SO[meu]}</p>`;
+  $(meu).open = true;
 }
 $("outros").innerHTML = (meu ? "Não é o seu sistema? Baixe para " : "Baixar para ") +
-  Object.keys(SO).filter(s => s !== meu).map(s => `<a href="${link(s)}">${s}</a>`).join(" ou ");
+  SO.filter(s => s !== meu).map(s => `<a href="${link(s)}">${s}</a>`).join(" ou ");
 // Número da versão e tamanho; sem resposta do GitHub, os botões continuam funcionando.
 fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r => r.ok ? r.json() : null).then(r => {
   if (!r) return;
