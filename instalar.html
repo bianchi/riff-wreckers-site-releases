@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Riff Wreckers: como instalar</title>
-<meta name="description" content="Corrida com combate e rock. Baixe para Windows, Mac ou Linux.">
+<meta name="description" content="Corrida com combate e rock. Baixe para Windows, Mac, Linux ou Android.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -32,11 +32,18 @@ codesign --force --deep --sign - /Applications/RiffWreckers.app</pre></li>
 <pre>chmod +x RiffWreckers.x86_64
 ./RiffWreckers.x86_64</pre></li>
 </ol></details>
+<details id="Android"><summary>Android</summary><ol>
+<li>No celular, baixe o <code>RiffWreckers.apk</code>. Se o navegador avisar que o arquivo pode ser perigoso, toque em <b>Baixar mesmo assim</b>.</li>
+<li>Abra o arquivo baixado. Na primeira vez, o Android pede para permitir a instalação por esse aplicativo: toque em <b>Configurações</b>, ligue <b>Permitir desta fonte</b> e volte.</li>
+<li>Toque em <b>Instalar</b>. Se o Play Protect avisar que não conhece o aplicativo, abra <b>Mais detalhes</b> e toque em <b>Instalar assim mesmo</b>. O aviso aparece porque o jogo não está na Play Store.</li>
+<li>Para falar no online, permita o microfone quando o jogo pedir.</li>
+<li>Para atualizar, baixe o novo .apk e instale por cima, sem desinstalar: as suas voltas continuam guardadas.</li>
+</ol><p>Precisa de um celular de 64 bits. O jogo abre deitado e aceita controle por Bluetooth ou USB. Não há versão para iPhone.</p></details>
 <p class="nota">Para jogar online, todos precisam da mesma versão. <a href="CREDITOS.txt">Créditos e licenças</a></p>
 </main>
 <script>
 const ua = navigator.userAgent;
-const so = location.hash.slice(1) || (/Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac" : /Linux|X11/.test(ua) && !/Android|CrOS/.test(ua) ? "Linux" : "");
+const so = location.hash.slice(1) || (/Android/i.test(ua) ? "Android" : /Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac" : /Linux|X11/.test(ua) && !/Android|CrOS/.test(ua) ? "Linux" : "");
 const d = so && document.getElementById(so);
 if (d) d.open = true;
 </script>
