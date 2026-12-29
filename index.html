@@ -37,7 +37,6 @@ if (meu) {
   $("principal").href = link(meu);
   $("principal").textContent = "Baixar para " + meu;
   $("instalar").href = "instalar.html#" + meu;
-  $("instalar").textContent = "Como instalar no " + meu;
 }
 $("outros").innerHTML = (meu ? "Não é o seu sistema? Baixe para " : "Baixar para ") +
   SO.filter(s => s !== meu).map(s => `<a href="${link(s)}">${s}</a>`).join(", ").replace(/, ([^,]*)$/, " ou $1");
