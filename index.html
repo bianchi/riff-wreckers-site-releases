@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Riff Wreckers: baixar o jogo</title>
-<meta name="description" content="Corrida com combate e rock. Baixe para Windows, Mac ou Linux.">
+<meta name="description" content="Corrida com combate e rock. Baixe para Windows, Mac, Linux ou Android.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
 <main>
 <h1>Corrida, combate e rock pesado</h1>
 <p>Carros, armas, campeonato e partidas online com os amigos.</p>
-<p id="celular" hidden><strong>O jogo é só para computador.</strong> Abra esta página no PC para baixar.</p>
+<p id="celular" hidden><strong>No celular, o jogo é só para Android.</strong> Para jogar no computador, abra esta página nele.</p>
 <a id="principal" class="botao" href="#" hidden></a>
 <div id="tamanho" class="nota"></div>
 <p id="outros"></p>
@@ -23,13 +23,15 @@
 </main>
 <script>
 const REPO = "bianchi/riff-wreckers-site-releases";
-const SO = ["Windows", "Mac", "Linux"];
-const link = so => `https://github.com/${REPO}/releases/latest/download/RiffWreckers-${so}.zip`;
+const SO = ["Windows", "Mac", "Linux", "Android"];
+const arquivo = so => `RiffWreckers${so === "Android" ? ".apk" : `-${so}.zip`}`;
+const link = so => `https://github.com/${REPO}/releases/latest/download/${arquivo(so)}`;
 const ua = navigator.userAgent;
 const celular = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-const meu = celular ? null : /Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac" : /Linux|X11/.test(ua) && !/CrOS/.test(ua) ? "Linux" : null;
+const android = /Android/i.test(ua);
+const meu = android ? "Android" : celular ? null : /Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac" : /Linux|X11/.test(ua) && !/CrOS/.test(ua) ? "Linux" : null;
 const $ = id => document.getElementById(id);
-$("celular").hidden = !celular;
+$("celular").hidden = !celular || android;
 if (meu) {
   $("principal").hidden = false;
   $("principal").href = link(meu);
@@ -38,12 +40,12 @@ if (meu) {
   $("instalar").textContent = "Como instalar no " + meu;
 }
 $("outros").innerHTML = (meu ? "Não é o seu sistema? Baixe para " : "Baixar para ") +
-  SO.filter(s => s !== meu).map(s => `<a href="${link(s)}">${s}</a>`).join(" ou ");
+  SO.filter(s => s !== meu).map(s => `<a href="${link(s)}">${s}</a>`).join(", ").replace(/, ([^,]*)$/, " ou $1");
 // Número da versão e tamanho; sem resposta do GitHub, os botões continuam funcionando.
 fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r => r.ok ? r.json() : null).then(r => {
   if (!r) return;
   $("versao").textContent = `Versão ${r.tag_name.replace(/^v/, "")}, de ${new Date(r.published_at).toLocaleDateString("pt-BR")}`;
-  const a = meu && r.assets.find(a => a.name === `RiffWreckers-${meu}.zip`);
+  const a = meu && r.assets.find(a => a.name === arquivo(meu));
   if (a) $("tamanho").textContent = Math.round(a.size / 1e6) + " MB";
 }).catch(() => {});
 </script>
