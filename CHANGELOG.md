@@ -1,5 +1,26 @@
 # Novidades do Riff Wreckers
 
+## 2026.12.31.2 - 31/12/2026
+
+**Carreira**
+- Sete mundos. Entram o Pântano Atômico, com o Grox, e o Trono de Ossos, a final contra o Mortus e todos os chefões.
+- Você começa com o Crowe no Falcon, sem vantagem. Cada mundo vencido libera o chefão e o carro dele; o Grim vem junto com o primeiro.
+- O Graves passa a ser o chefão do Zero Absoluto.
+- Piloto novo: Mortus.
+
+**Pistas**
+- As 35 pistas podem ser escolhidas no campeonato, no contra o relógio, na corrida rápida e no online, cada uma com o seu ranking.
+- Tela de campeonato nova: monte a lista de etapas e mude a ordem.
+- Lava nova.
+
+**Corrida e telas**
+- A tela dos controles fica 5 segundos, para dar tempo de ler (um botão pula).
+- Os bots não soltam itens logo depois da largada.
+- No contra o relógio, o carro corre sem armas.
+- Cada nível de motor agora vale 3%.
+- Aviso de troféu maior, e aviso quando você entra no top 10.
+- Para jogar online, todos precisam desta versão.
+
 ## 2026.12.31.1 - 31/12/2026
 
 **Carro e pistas**
