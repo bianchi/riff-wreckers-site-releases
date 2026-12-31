@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riff Wreckers: novidades</title>
+<meta name="description" content="O que mudou em cada versão do Riff Wreckers.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<nav><a href="index.html">Página inicial</a><a href="imagens.html">Imagens</a><a href="instalar.html">Instalação</a><a href="novidades.html" aria-current="page">Novidades</a></nav>
+<main>
+<h1>Novidades</h1>
+<p><a href="index.html">Baixar o jogo</a></p>
+<div id="lista"><p><a href="CHANGELOG.md">Ver a lista de mudanças</a></p></div>
+</main>
+<script>
+// A lista vem do CHANGELOG.md: títulos, itens com traço e negrito.
+const texto = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+fetch("CHANGELOG.md").then(r => r.ok ? r.text() : Promise.reject()).then(md => {
+  let html = "", itens = false;
+  for (const linha of md.split("\n")) {
+    const item = linha.startsWith("- ");
+    if (itens && !item) { html += "</ul>"; itens = false; }
+    if (linha.startsWith("## ")) html += `<h2>${texto(linha.slice(3))}</h2>`;
+    else if (item) { if (!itens) { html += "<ul>"; itens = true; } html += `<li>${texto(linha.slice(2))}</li>`; }
+    else if (linha.trim() && !linha.startsWith("# ")) html += `<p>${texto(linha)}</p>`;
+  }
+  document.getElementById("lista").innerHTML = html + (itens ? "</ul>" : "");
+}).catch(() => {});
+</script>
+</body>
+</html>

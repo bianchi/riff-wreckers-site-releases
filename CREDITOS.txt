@@ -63,3 +63,6 @@ Alterações: poses novas, tatuagens, cabelo, roupas, sujeira e desgaste, cores,
 - "MORDRAK // The Executioner", Atahan3D (Mordrak): https://sketchfab.com/3d-models/mordrak-the-executioner-c034cf3ba7834462ab052efe7221d32c
 - "Grim Bounty Hunter - Dark Fantasy Manhunter", Pigcraft (Crowe; couro menos brilhante): https://sketchfab.com/3d-models/grim-bounty-hunter-dark-fantasy-manhunter-ee10ec89c95741a4b4fe3bce1713c7ee
 - "Woman Base Character", grab3d, CC0 (feito com IA; declarar na Steam): https://grab3d.com/models/characters/woman-base-character/
+
+Coliseu da arena: "Colosseum", de Vladyslav Holhanov (CC BY 4.0, adaptado)
+https://sketchfab.com/3d-models/colosseum-a416564e36fb450594c45b1bce119188
