@@ -1,5 +1,29 @@
 # Novidades do Riff Wreckers
 
+## 2026.12.31.1 - 31/12/2026
+
+**Carro e pistas**
+- O Falcon é outro carro, com visual novo.
+- Peças de sucata na beira das pistas: quem bate perde um pouco de blindagem.
+- Sons de motor novos na largada e na velocidade máxima.
+
+**Arena de destruição**
+- Coliseu maior, com o deserto em volta. Os itens aparecem em lugares diferentes a cada partida, e não há turbo.
+- Quem explode outro carro ganha bônus, e a primeira explosão vale o dobro. Quem derruba com uma batida leva o que restava da blindagem.
+- Carro que cai na lava afunda aos poucos.
+- No resultado, dá para jogar de novo sem voltar ao menu.
+
+**Combate e telas**
+- O laser continua queimando enquanto o feixe aparece.
+- Aviso na tela quando você ganha um troféu.
+- Na carreira, a garagem só pede o carro. No menu, Troféus vem antes de Créditos.
+- Ícone e abertura novos.
+
+**Online**
+- Termos de uso antes de jogar, e dá para bloquear e denunciar jogadores na sala e na pausa.
+- Registros de falhas passam a ser enviados, para corrigirmos os erros (veja a política de privacidade).
+- Para jogar online, todos precisam desta versão.
+
 ## 2026.12.30.4 - 30/12/2026
 
 **Carreira** (em Offline)
