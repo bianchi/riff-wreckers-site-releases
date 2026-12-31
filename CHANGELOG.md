@@ -1,5 +1,10 @@
 # Novidades do Riff Wreckers
 
+## 2026.12.31.4 - 31/12/2026
+
+**Contra o relógio**
+- Sempre sem assistências, para os tempos se compararem. Quem as ligou vê um aviso na largada; nas corridas elas continuam valendo.
+
 ## 2026.12.31.3 - 31/12/2026
 
 **Direção**
