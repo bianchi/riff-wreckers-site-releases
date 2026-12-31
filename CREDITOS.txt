@@ -2,11 +2,12 @@
 - Musicas/Eyesplit.ogg: "Eyesplit", © 2016 Shane Ivers (https://www.silvermansound.com/free-music/eyesplit), CC BY 4.0. Volume igualado. O crédito é obrigatório em toda versão distribuída.
 - Carro/Re.wav: "Car in reverse #2", BigSoundBank (https://bigsoundbank.com/car-in-reverse-2-s0848.html), CC0, escolhida pelo dono. Do engate ao auge, mais um laço com o tom nivelado, por `ferramentas-motor.py`.
 - Carro/Pneus.wav: "Car tire squeal skid loop", Tom Haigh (audible-edge), enviado por qubodup, OpenGameArt (https://opengameart.org/content/car-tire-squeal-skid-loop), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Convertido para mono e volume ajustado por `ferramentas-motor.py`. O crédito é obrigatório em toda versão distribuída.
+- Carro/MotorTopo.wav (velocidade máxima): "Vehicle - Essentials", NoxSound, Unity Asset Store (licença padrão EULA), motor de carro a 2000 RPM; volume e emenda ajustados.
 - Carro/Motor.wav: "Car engine loop 96kHz, 4s", qubodup, OpenGameArt (https://opengameart.org/content/car-engine-loop-96khz-4s), CC BY 3.0. Convertido para mono e volume ajustado por `ferramentas-motor.py`. O crédito é obrigatório em toda versão distribuída.
 - Efeitos/: Tiro, Explosao, Granada, Batida, Acerto e GolpeNoEscudo montados com gravações CC0 do OpenGameArt (sons-gravados/opengameart): 25 CC0 bang, 100 CC0 metal and wood e 75 CC0 breaking (rubberduck), Mechanical Explosion, Chunky Explosion, Battle at sea, 27 Metal Audio Samples, The Free Firearm Sound Library. Laser: "Theremin Laser SFX" (Long/Space 4), Zane Little Music, CC0, https://opengameart.org/content/theremin-laser-sfx, escolhido pelo dono. Os outros são sintetizados por `ferramentas-sons.py`.
 
 - Narrador: vozes "Eliel" (português) e "Jeff Wells" (inglês) da ElevenLabs, gravadas em 30/12/2026 com plano pago.
-- Efeitos/Motores.wav: dois sons gerados pelo dono na ElevenLabs (sons-gravados/), cortados por `ferramentas-sons.py`. Mesma ressalva.
+- Efeitos/Motores.wav (contagem): gravação "AC Cobra" (s0534) do BigSoundBank (https://bigsoundbank.com), CC0, em laço.
 - Musicas/Car Car.ogg: "Car - Car Music", alex-morgan, Pixabay (https://pixabay.com/sound-effects/musical-car-car-music-545487/), esticada por `ferramentas-musica.py`. Licença de conteúdo do Pixabay, lida em 26/12/2026: pode usar e adaptar de graça, sem crédito obrigatório; não pode vender nem distribuir a faixa solta. A página marca a faixa como gerada por IA e registrada no Content ID: vídeos do jogo podem receber reivindicação automática no YouTube.
 - Carro/Mira1 a Mira3.wav: "Missile Lock Warning", Chisper, Pixabay (https://pixabay.com/sound-effects/film-special-effects-missile-lock-warning-652800/), escolhida pelo dono e cortada por `ferramentas-alerta.py`. Mesma licença do Pixabay; marcada como gerada por IA.
 - Efeitos/Missil.wav: "Rocket Launcher", 49053354, Pixabay (https://pixabay.com/sound-effects/film-special-effects-rocket-launcher-307512/), escolhido pelo dono, montado por `ferramentas-sons.py`. Mesma licença do Pixabay.
@@ -23,7 +24,8 @@
 - Asfalto, Areia e Rocha partem de fotos do Poly Haven (CC0, uso livre): asphalt_02, gravelly_sand e rock_face_03, em https://polyhaven.com. Originais em cenario-fotos/; tratamento em ferramentas-cenario.py.
 - Todo o resto desta pasta é próprio, desenhado por ferramentas-cenario.py.
 
-- Falcon/: "Ford Falcon XB GT Interceptor", de sarayel, Sketchfab, CC BY-SA 4.0 (crédito obrigatório; o modelo adaptado continua sob a mesma licença)
+- Falcon/: SAT 1, do pacote "Survival Armored truck", de XtreemARTS, Unity Asset Store (licença padrão da loja; rodas, lanternas e pintura alteradas)
+- Obstaculos/Sucata*.obj e Cenario/Sucata.png: "Junkyard Car Parts", de Gade Embossed, Unity Asset Store (licença padrão da loja; simplificados)
   https://sketchfab.com/3d-models/ford-falcon-xb-gt-interceptor-bdb8783310e34bf896cf0cde08bac168
   https://creativecommons.org/licenses/by-sa/4.0/
   Alterações: texturas reunidas numa folha, lataria com a cor do jogador, vidros escurecidos, marca do pneu apagada, rodas separadas, menos triângulos. Não há logotipo da Ford no modelo.
