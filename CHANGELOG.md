@@ -1,5 +1,12 @@
 # Novidades do Riff Wreckers
 
+## 2026.12.31.3 - 31/12/2026
+
+**Direção**
+- Assistência em curvas e assistência de freio nas configurações, cada uma em Nenhum, Baixo ou Alto. No computador começam desligadas.
+- No Difícil as assistências ficam desligadas.
+- O nível padrão agora é o Normal.
+
 ## 2026.12.31.2 - 31/12/2026
 
 **Carreira**
