@@ -1,5 +1,22 @@
 # Novidades do Riff Wreckers
 
+## 2027.1.1.1 - 01/01/2027
+
+**Online**
+- Quem cria a sala escolhe se as assistências são permitidas. O padrão é não permitir, e vale para todos. Com os bots no Difícil, fica sempre em não permitir.
+- Quem usa as assistências vê um aviso na largada quando a sala não as permite.
+- Para jogar online, todos precisam desta versão.
+
+**Configurações**
+- Agora em duas abas: Geral e Controles. Música e efeitos também aparecem no computador.
+- No celular com controle, a tela troca na hora e mostra só os botões do controle.
+
+**Contra o relógio**
+- O aviso de assistências desligadas ficou maior, da contagem aos primeiros segundos da volta.
+
+**Android**
+- O jogo passa a ser instalado e atualizado só pela Play Store. Ao abrir, ele avisa quando há versão nova na loja.
+
 ## 2026.12.31.6 - 31/12/2026
 
 **Carreira**

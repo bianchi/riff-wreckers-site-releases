@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Riff Wreckers: baixar o jogo</title>
-<meta name="description" content="Corrida com combate e rock. Baixe para Windows, Mac, Linux ou Android.">
+<meta name="description" content="Corrida com combate e rock. Para Windows, Mac, Linux e Android.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -15,6 +15,7 @@
 <p>Carros, armas, campeonato e partidas online com os amigos.</p>
 <p id="celular" hidden><strong>No celular, o jogo é só para Android.</strong> Para jogar no computador, abra esta página nele.</p>
 <a id="principal" class="botao" href="#" hidden></a>
+<p id="teste" class="nota" hidden>No Android, o jogo está em teste fechado: por enquanto a página da Play Store só abre para quem está na lista de testadores.</p>
 <div id="tamanho" class="nota"></div>
 <p id="outros"></p>
 <p id="versao" class="nota"></p>
@@ -24,22 +25,24 @@
 <script>
 const REPO = "bianchi/riff-wreckers-site-releases";
 const SO = ["Windows", "Mac", "Linux", "Android"];
-const arquivo = so => `RiffWreckers${so === "Android" ? ".apk" : `-${so}.zip`}`;
-const link = so => `https://github.com/${REPO}/releases/latest/download/${arquivo(so)}`;
+const LOJA = "https://play.google.com/store/apps/details?id=br.com.jhob.riffwreckers";
+const arquivo = so => `RiffWreckers-${so}.zip`;
+const link = so => so === "Android" ? LOJA : `https://github.com/${REPO}/releases/latest/download/${arquivo(so)}`;
 const ua = navigator.userAgent;
 const celular = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
 const android = /Android/i.test(ua);
 const meu = android ? "Android" : celular ? null : /Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac" : /Linux|X11/.test(ua) && !/CrOS/.test(ua) ? "Linux" : null;
 const $ = id => document.getElementById(id);
 $("celular").hidden = !celular || android;
+$("teste").hidden = !android;
 if (meu) {
   $("principal").hidden = false;
   $("principal").href = link(meu);
-  $("principal").textContent = "Baixar para " + meu;
+  $("principal").textContent = android ? "Abrir na Play Store" : "Baixar para " + meu;
   $("instalar").href = "instalar.html#" + meu;
 }
 $("outros").innerHTML = (meu ? "Não é o seu sistema? Baixe para " : "Baixar para ") +
-  SO.filter(s => s !== meu).map(s => `<a href="${link(s)}">${s}</a>`).join(", ").replace(/, ([^,]*)$/, " ou $1");
+  SO.filter(s => s !== meu).map(s => `<a href="${link(s)}">${s === "Android" ? "Android (Play Store)" : s}</a>`).join(", ").replace(/, ([^,]*)$/, " ou $1");
 // Número da versão e tamanho; sem resposta do GitHub, os botões continuam funcionando.
 fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r => r.ok ? r.json() : null).then(r => {
   if (!r) return;
