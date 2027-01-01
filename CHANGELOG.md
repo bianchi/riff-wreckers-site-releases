@@ -1,5 +1,10 @@
 # Novidades do Riff Wreckers
 
+## 2027.1.1.4 - 01/01/2027
+
+**Tela dividida**
+- Antes da largada, cada jogador vê os comandos do aparelho que está usando, com o nome dele, na sua parte da tela.
+
 ## 2027.1.1.3 - 01/01/2027
 
 **Corrida**
