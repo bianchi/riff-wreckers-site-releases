@@ -1,5 +1,28 @@
 # Novidades do Riff Wreckers
 
+## 2027.1.1.2 - 01/01/2027
+
+**Carreira**
+- Novo modo Carreira em dupla: dois jogadores na mesma tela, e basta um dos dois vencer para avançar.
+- O nível dos bots, o piloto e o carro são escolhidos antes de começar e valem até o fim. Trocar o nível reinicia a carreira, com aviso antes.
+- Pilotos e carros liberados ficam guardados e podem ser usados na carreira seguinte, mesmo que você reinicie.
+- A carreira é sempre com dano normal.
+
+**Entre as corridas**
+- Nova tela entre as etapas da carreira e do campeonato: classificação, próxima pista com o desenho do circuito, loja e abandonar.
+- Dicas em todas as telas de espera.
+- A tela dos comandos aparece logo antes da largada, com contagem, e um botão pula.
+
+**Troféus**
+- Agora são 37: um por chefão, mais oito novos, da carreira em dupla à arena. "Lenda do Ranking" saiu.
+- Muitos ficaram mais difíceis, e a tela mostra o progresso de cada um. O que você já ganhou continua seu.
+
+**Corrida**
+- Com o míssil teleguiado, uma mira pisca no carro que ele vai seguir, se estiver ao alcance.
+- O turbo de fábrica dura 5% mais e dá 5% mais velocidade.
+- Da segunda volta em diante, aparecem mais 4 munições de tiro na pista: são 12 por volta, em vez de 8.
+- A lava da pista também tira um pouco da velocidade.
+
 ## 2027.1.1.1 - 01/01/2027
 
 **Online**

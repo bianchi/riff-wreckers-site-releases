@@ -50,6 +50,27 @@ fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r => r.ok ? r
   const a = meu && r.assets.find(a => a.name === arquivo(meu));
   if (a) $("tamanho").textContent = Math.round(a.size / 1e6) + " MB";
 }).catch(() => {});
+
+// Contador de downloads, só para quem inspeciona a página: fica no elemento #downloads, que não aparece.
+(async () => {
+  const soma = { total: 0, Windows: 0, Mac: 0, Linux: 0, Android: 0, atualizacoes: 0 }, versoes = {};
+  for (let pagina = 1; pagina <= 10; pagina++) {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100&page=${pagina}`);
+    if (!r.ok) return;
+    const lista = await r.json();
+    for (const { tag_name, assets } of lista) for (const { name, download_count: n } of assets) {
+      if (name.includes("-remendo-")) { soma.atualizacoes += n; continue; }
+      const so = name.endsWith(".apk") ? "Android" : (name.match(/^RiffWreckers-(Windows|Mac|Linux)\.zip$/) || [])[1];
+      if (!so) continue;
+      soma[so] += n; soma.total += n; versoes[tag_name] = (versoes[tag_name] || 0) + n;
+    }
+    if (lista.length < 100) break;
+  }
+  const e = document.getElementById("downloads");
+  for (const k in soma) e.setAttribute("data-" + k.toLowerCase(), soma[k]);
+  e.textContent = Object.entries(versoes).map(([v, n]) => `${v}: ${n}`).join(" | ");
+})().catch(() => {});
 </script>
+<div id="downloads" hidden></div>
 </body>
 </html>
