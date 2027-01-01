@@ -1,5 +1,10 @@
 # Novidades do Riff Wreckers
 
+## 2027.1.1.3 - 01/01/2027
+
+**Corrida**
+- A mira do míssil teleguiado ganhou desenho novo, menor e no centro do carro, e apita a cada piscada.
+
 ## 2027.1.1.2 - 01/01/2027
 
 **Carreira**
