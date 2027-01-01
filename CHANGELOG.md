@@ -1,5 +1,10 @@
 # Novidades do Riff Wreckers
 
+## 2026.12.31.5 - 31/12/2026
+
+**Direção**
+- A assistência em curvas no Alto ficou mais fraca: ajuda, mas é preciso virar.
+
 ## 2026.12.31.4 - 31/12/2026
 
 **Contra o relógio**
