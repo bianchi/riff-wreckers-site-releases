@@ -1,5 +1,10 @@
 # Novidades do Riff Wreckers
 
+## 2026.12.31.6 - 31/12/2026
+
+**Carreira**
+- A garagem mostra também os pilotos e carros bloqueados, apagados, com a dica de quem vencer para liberar cada um.
+
 ## 2026.12.31.5 - 31/12/2026
 
 **Direção**
