@@ -1,5 +1,32 @@
 # Novidades do Riff Wreckers
 
+## 2027.1.2.1 - 02/01/2027
+
+**Garagem**
+- Nova GARAGEM no menu principal: veja cada carro girando, nas oito cores, e experimente 147 itens de aparência: pinturas, rodas, aerofólios, escapamentos, luzes, para-choques, grades, enfeites de teto e adesivos.
+- Cada carro guarda os seus itens, e eles aparecem em todos os modos. No online, os outros veem. São só visual: não mudam o desempenho.
+- Marque a sua cor favorita. Você começa sempre com ela; no online, se ninguém a tiver pego antes. Na tela dividida, cada jogador tem a sua.
+- Fora do online, dá para trocar a cor só para aquela corrida.
+
+**Desafio do dia**
+- Um objetivo novo por dia, no menu OFFLINE. Cumpriu, ganhou uma caixa com um item.
+- As chances e o tempo para abrir aparecem na tela: comum 55% (3 h), incomum 25% (5 h), rara 15% (8 h), lendária 4% (12 h) e mítica 1% (24 h).
+- Depois de 40 caixas sem lendária, a seguinte é lendária ou melhor; depois de 150 sem mítica, a seguinte é mítica.
+- Você só recebe um item repetido quando já tem todos daquela raridade, e ele vira sucata.
+
+**Corrida**
+- Arma nova: lança-chamas, de curto alcance e dano alto.
+- Atalhos arriscados em 14 pistas: estrada estreita, curvas fechadas, pedras, óleo e lava. Os bots também arriscam.
+- Eventos: em uma de cada quatro corridas, a 2ª e a 3ª volta têm areia, temporal, nevasca, apagão, erupção ou vazamento tóxico. Não valem no contra o relógio, e dá para desligar.
+- Replay em câmera lenta da melhor explosão, no fim da corrida e da arena.
+- Depois de explodir, o carro volta em 2 segundos.
+
+**Arena**
+- Modo novo: bomba-relógio. Quem está com a bomba passa ao encostar em outro carro; no zero, ela explode.
+
+**Online**
+- Para jogar junto, todos precisam desta versão. Ela ainda não está no Android: por enquanto, computador e celular não entram na mesma sala.
+
 ## 2027.1.1.4 - 01/01/2027
 
 **Tela dividida**

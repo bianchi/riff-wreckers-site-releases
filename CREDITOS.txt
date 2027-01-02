@@ -68,3 +68,17 @@ Alterações: poses novas, tatuagens, cabelo, roupas, sujeira e desgaste, cores,
 
 Coliseu da arena: "Colosseum", de Vladyslav Holhanov (CC BY 4.0, adaptado)
 https://sketchfab.com/3d-models/colosseum-a416564e36fb450594c45b1bce119188
+
+## Itens de aparência dos carros
+
+CC BY 4.0 (crédito obrigatório), do Sketchfab; recortados, redimensionados e, nos aros, sem os pneus do pacote:
+- "Ultimate Car Spoiler Pack", DevPoly3D (aerofólios)
+- "Exhaust Pack", themodel_finder (escapamentos 1 a 7)
+- "Low Poly Car- Mode Lights", Aditya Graphical (quatro faróis)
+- "Realistic JDM Rim Pack", Visthétique (aros 43 a 46)
+
+Gratuitos da Unity Asset Store (licença padrão):
+- "Stylized Customizable Cars post apo v1", Dmitrii Kutsenko (rodas 1 a 6, para-choques, guincho, luzes e enfeites de teto)
+- "RIMS - Lite Edition", FANNC (rodas 7 a 15); "Rims", MARCINS ASSETS (16 a 20); "Simple Drift Tyres", AiKodex (21 a 30); "Low Poly 3D wheel Model Pack", Pow2Magic (31 a 42)
+
+Adesivos: símbolos de Noto Sans Symbols e Symbols 2 (Google, SIL OFL 1.1); caveira de Lorc (game-icons.net, CC BY 3.0). As outras peças são próprias.
